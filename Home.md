@@ -5,7 +5,7 @@
 - [[GET] 전체 문제 개수 조회](https://github.com/ayoung0073/ARS-backend/wiki/%5BGET%5D-%EC%A0%84%EC%B2%B4-%EB%AC%B8%EC%A0%9C-%EA%B0%9C%EC%88%98-%EC%A1%B0%ED%9A%8C)
 - [[POST] 문제 등록](https://github.com/ayoung0073/ARS-backend/wiki/%5BPOST%5D-%EB%AC%B8%EC%A0%9C-%EB%93%B1%EB%A1%9D)
 - [[PUT] 문제 난이도 수정](https://github.com/ayoung0073/ARS-backend/wiki/%5BPUT%5D-%EB%AC%B8%EC%A0%9C-%EB%82%9C%EC%9D%B4%EB%8F%84-%EC%88%98%EC%A0%95)
-- [[DELETE] 문제 삭제]()
+- [[DELETE] 문제 삭제](https://github.com/ayoung0073/ARS-backend/wiki/%5BDELETE%5D-%EB%AC%B8%EC%A0%9C-%EC%82%AD%EC%A0%9C)
 
 ### Review
 - [[POST] 리뷰 저장]()
