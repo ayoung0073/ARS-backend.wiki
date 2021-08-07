@@ -9,7 +9,7 @@
 
 ### Review
 - [[POST] 리뷰 저장]()
-- [[PUT] 리뷰 수정]()
+- [[PUT] 리뷰 수정](https://github.com/ayoung0073/ARS-backend/wiki/%5BPUT%5D-%EB%A6%AC%EB%B7%B0-%EC%88%98%EC%A0%95)
 - [[DELETE] 리뷰 삭제]()
 
 ### Guest
