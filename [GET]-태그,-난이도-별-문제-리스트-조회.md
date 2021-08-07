@@ -19,7 +19,7 @@ tag와 step 모두 입력하는 경우 전체 조회됩니다.
 
 ### Example
 ```
-/api/problems?tag=백준&size=3
+[GET] /api/problems?tag=백준&size=3
 ```
 
 ## Response
