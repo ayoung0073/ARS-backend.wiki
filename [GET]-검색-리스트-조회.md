@@ -6,6 +6,7 @@
 <br>
 
 <img width="800" src="https://user-images.githubusercontent.com/69340410/128596739-9406eb95-4190-4aa4-ac56-954757ec76ac.png" />
+
 ### Example
 ```
 [GET] /api?search=dp
