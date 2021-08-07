@@ -14,7 +14,7 @@
 
 ### Guest
 - [[GET] 방명록 리스트 조회](https://github.com/ayoung0073/ARS-backend/wiki/%5BGET%5D-%EB%B0%A9%EB%AA%85%EB%A1%9D-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
-- [[POST] 방명록 등록]()
+- [[POST] 방명록 등록](https://github.com/ayoung0073/ARS-backend/wiki/%5BPOST%5D-%EB%B0%A9%EB%AA%85%EB%A1%9D-%EB%93%B1%EB%A1%9D)
 - [[DELETE] 방명록 삭제]()
 
 ### Search
