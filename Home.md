@@ -1,6 +1,6 @@
 ## API
 ### Problem
-- [[GET] 태그, 난이도 별 문제 리스트 조회]()
+- [[GET] 태그, 난이도 별 문제 리스트 조회](https://github.com/ayoung0073/ARS-backend/wiki/%5BGET%5D-%ED%83%9C%EA%B7%B8,-%EB%82%9C%EC%9D%B4%EB%8F%84-%EB%B3%84-%EB%AC%B8%EC%A0%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 - [[GET] 문제 상세 조회]()
 - [[GET] 전체 문제 개수 조회]()
 - [[POST] 문제 등록]()
