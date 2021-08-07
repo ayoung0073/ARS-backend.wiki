@@ -2,120 +2,120 @@
 | Method | URL                                        | Description      |
 | ------ | ---------------------------- | --------- |
 | GET    | /api/problems| 태그, 난이도 별 문제 리스트 조회 |
-- Query Params
 
-| Param | Type| Description      |Required|
-| ------ | --------- | --------- |---|
-| tag    | /api/problems| 태그, 난이도 별 문제 리스트 조회 |
 <br>
+<img width="800" src="https://user-images.githubusercontent.com/69340410/128595846-3e9fa2d4-1c1d-4ed9-aacd-495ace7343dc.png" />
 
-<img width="400" src="https://user-images.githubusercontent.com/69340410/120174511-22a70a00-c240-11eb-819e-734a533a5092.png" />
+#### Query Params
 
-## Request Header
+| Param |  Description      |Required|Default|
+| ------  | --------- |---|--|
+| tag    | 태그 이름|X|전체("")|
+| step    | 난이도 (1~5)|X|전체(0)|
+| page    |  페이지 번호|X|0|
+| size    |  문제 개수 |X|12|
 
-```json
-{
-    "Content-Type": "application/json",
-    "accessToken": "[토큰]"
-}
+tag와 step 모두 입력하는 경우 전체 조회됩니다.
+
+### Example
+```
+/api/problems?tag=백준&size=3
 ```
 
-
-#### ㅤ
 ## Response
 마이페이지의 사용자 정보는 사용자 정보 조회 정보와 동일합니다.
-### < Success >
+### Success
 - 북마크 존재하는 경우
 ```json
 {
-  "status": 200,
-  "message": "마이페이지 정보입니다.",
-  "data": {
-    "user": {
-      "id": 1,
-      "email": "ayong0310@naver.com",
-      "nickname": "에이용",
-      "createdDate": "2021-04-20 14:57:34",
-      "intro": "프로필 자기소개",
-      "profileUrl": "testurl.png",
-      "socialType": null,
-      "socialId": null
-    },
-    "friendCount": 4,
-    "bucketCount": 13,
-    "bookmark": {
-      "bookmarkList": [
+    "status": 200,
+    "message": "문제 리스트 조회 성공입니다.",
+    "data": [
         {
-          "id": 93,
-          "bucketName": "버킷리스트 제목 여행",
-          "endDate": "2021-05-05 00:00:00",
-          "categoryId": 2
+            "id": 97,
+            "title": "10844. 쉬운 계단 수",
+            "link": "https://www.acmicpc.net/problem/10844",
+            "step": 1,
+            "notificationDate": "2021-11-07",
+            "tagList": [
+                {
+                    "id": 91,
+                    "tag": {
+                        "id": 2,
+                        "tagName": "백준"
+                    }
+                },
+                {
+                    "id": 92,
+                    "tag": {
+                        "id": 3,
+                        "tagName": "DP"
+                    }
+                }
+            ]
         },
         {
-          "id": 1,
-          "bucketName": "국내 한바퀴 돌아보기",
-          "endDate": "2021-02-05 00:00:00",
-          "categoryId": 1
+            "id": 96,
+            "title": "2293. 동전 1",
+            "link": "https://www.acmicpc.net/problem/2293",
+            "step": 3,
+            "notificationDate": "2021-08-21",
+            "tagList": [
+                {
+                    "id": 89,
+                    "tag": {
+                        "id": 2,
+                        "tagName": "백준"
+                    }
+                },
+                {
+                    "id": 90,
+                    "tag": {
+                        "id": 3,
+                        "tagName": "DP"
+                    }
+                }
+            ]
         },
         {
-          "id": 38,
-          "bucketName": "마지막마지막마지막",
-          "endDate": "2020-06-06 00:00:00",
-          "categoryId": 2
+            "id": 89,
+            "title": "12865. 평범한 배낭",
+            "link": "https://www.acmicpc.net/problem/12865",
+            "step": 5,
+            "notificationDate": "2021-11-07",
+            "tagList": [
+                {
+                    "id": 81,
+                    "tag": {
+                        "id": 2,
+                        "tagName": "백준"
+                    }
+                },
+                {
+                    "id": 82,
+                    "tag": {
+                        "id": 3,
+                        "tagName": "DP"
+                    }
+                }
+            ]
         }
-      ],
-      "bookMarkCount": 3
-    }
-  }
-}
-```
-- 북마크 존재하지 않는 경우
-```json
-{
-  "status": 200,
-  "message": "마이페이지 정보입니다.",
-  "data": {
-    "user": {
-      "id": 7,
-      "email": "test2@naver.com",
-      "nickname": "테스트2",
-      "createdDate": "2021-05-01 08:35:37",
-      "intro": "테스트다",
-      "profileUrl": "123123",
-      "socialType": null,
-      "socialId": null
-    },
-    "friendCount": 0,
-    "bucketCount": 0,
-    "bookmark": {
-      "bookmarkList": [],
-      "bookMarkCount": 0
-    }
-  }
+    ]
 }
 ```
 
-#### ㅤ
-### < Fail >
-
-
-- 잘못된 토큰
-```json
-{
-  "message": "JWT가 없거나 잘못된 값 입니다",
-  "status": 401,
-  "errors": [],
-  "code": "J001"
-}
-```
+ㅤ
+### Fail
 
 - 서버 에러
 ```json
 {
-  "message": "Server Error",
-  "status": 500,
-  "errors": [],
-  "code": "C004"
+    "status": 500,
+    "message": "Internal Server Error",
+    "data": null
 }
 ```
+
+
+
 
